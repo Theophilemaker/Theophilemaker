@@ -7,7 +7,7 @@
 <h1 align="center">Hi, I'm Theophile Niragire 👋</h1>
 
 <h3 align="center">
-  Junior Full-Stack Software Developer | Business Information Technology
+  Medium Full-Stack Software Developer | Business Information Technology
 </h3>
 
 <p align="center">
