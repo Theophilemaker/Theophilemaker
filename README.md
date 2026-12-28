@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <img width="100" height="100" alt="my picture" src="https://github.com/user-attachments/assets/7288dcd7-2ab2-49bc-bd2a-416862100f60" alt="Theophile Niragire - Software Developer"/>
+  <img width="380" height="400" alt="my picture" src="https://github.com/user-attachments/assets/7288dcd7-2ab2-49bc-bd2a-416862100f60" alt="Theophile Niragire - Software Developer"/>
 
 </p>
 
